@@ -49,6 +49,136 @@ git push -u origin main
 ```
 
 
+# Clonar como colaborador
+Clona el repositorio
+```
+git clone 
+```
+crear una rama propia 
+```
+git checkout -b development
+```
+Hacer cambios necesarios 
+### Agregar los cambios en development primero
+
+```
+git status
+
+git add .
+
+ git commit -m "First commit"
+
+ git push
+
+ git push --set-upstream origin development
+
+
+
+```
+
+### Integrar los cambios a main
+
+```
+
+ git branch
+
+# Cambia a la rama main
+git checkout main
+
+ git branch
+
+# Trae los últimos cambios del repositorio remoto
+
+git pull origin main
+
+# Fusiona la rama colaborator en main
+
+git merge colaborator
+
+
+# Sube los cambios a main
+git push origin main
+
+
+```
+
+
+### Traer los cambios de otro colaborador 
+
+
+```
+
+# Asegúrate de estar en main
+git checkout main
+
+# Descarga los últimos cambios del remoto
+git fetch origin
+
+# Actualiza tu main local con los cambios del remoto
+git pull origin main
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
