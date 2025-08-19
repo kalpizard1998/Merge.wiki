@@ -76,17 +76,43 @@ pip install djangorestframework
 pip install django-cors-headers 
 ```
 
-Configuracion añadiendo corsheaders y rest_framework 
+Configuracion añadiendo corsheaders y rest_framework en ``Merge-colaborador\django_crud_api\settings.py``
+
+``INSTALLED_APPS``
 
 
+
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'corsheaders',  # Añadido
+    'rest_framework', #
+    'task', # Agregar la aplicacion
+    
+]
 
 
 ```
 
 ```
+MIDDLEWARE = [
+    'django.middleware.security.SecurityMiddleware',
+    'django.contrib.sessions.middleware.SessionMiddleware',
+    # Cors
+    'corsheaders.middleware.CorsMiddleware',
+    'django.middleware.common.CommonMiddleware',
+    'django.middleware.csrf.CsrfViewMiddleware',
+    'django.contrib.auth.middleware.AuthenticationMiddleware',
+    'django.contrib.messages.middleware.MessageMiddleware',
+    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+]
 
-
-
+```
 
 
 
