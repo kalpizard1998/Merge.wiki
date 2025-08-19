@@ -41,8 +41,23 @@ python manage.py startapp task
 
 ```
 
+Para ejecutar modelos de la base de datos 
+
+```
+python manage.py migrate 
 
 
+```
+
+
+
+
+
+```
+ python manage.py runserver 
+
+
+```
 
 
 
