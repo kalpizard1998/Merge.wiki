@@ -27,16 +27,19 @@ python manage.py runserver
 
 ```
 
-# Instalar una aplicacion 
+# Instalar una aplicacion tareas 
+```
+ python manage.py startapp tareas
 ```
 
+
+Para añadir la aplicacion a nuestro proyecto 
 ```
 
+python manage.py startapp task
 
 
-
-
-
+```
 
 
 
