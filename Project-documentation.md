@@ -1,0 +1,115 @@
+# Crear entorno virtual 
+
+```
+
+pip install virtualenv
+
+
+ python -m venv venv
+
+.\venv\Scripts\activate
+
+```
+
+### Instalar dependencias
+``(venv) PS C:\Users\kevin\Desktop\Merge-colaborador>``
+
+
+Instalar django
+```
+pip install django
+
+django-admin startproject django_crud_api .
+
+
+python manage.py runserver
+
+
+```
+
+# Instalar una aplicacion 
+```
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
