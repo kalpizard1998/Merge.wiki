@@ -56,15 +56,34 @@ python manage.py migrate
 ```
  python manage.py runserver 
 
+```
+
+### Instalacion modulo django rest framework
+
+Estando en el entorno virutal 
+
+
+```
+pip install djangorestframework
 
 ```
 
+### Instalacion para poder comunicar frontend con backend 
+
+
+```
+
+pip install django-cors-headers 
+```
+
+Configuracion añadiendo corsheaders y rest_framework 
 
 
 
 
+```
 
-
+```
 
 
 
