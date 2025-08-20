@@ -175,20 +175,26 @@ python manage.py createsuperuser
 ```
 
 Completar credenciales ``Guardarla``
+```
+http://localhost:8000/admin/
+```
+
+
+Visitar django administration ``Usar credenciales``
+
+
+``Merge-colaborador\tasks\admin.py``
 
 
 
+```
 
 
+from django.contrib import admin
+from .models import Task  # ← Importa desde tus modelos locales
 
-
-
-
-
-
-
-
-
+admin.site.register(Task)
+```
 
 
 
