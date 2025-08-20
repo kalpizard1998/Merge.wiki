@@ -22,34 +22,8 @@ pip install django
 django-admin startproject django_crud_api .
 
 
-python manage.py runserver
-
 
 ```
-
-# Instalar una aplicacion tareas 
-```
- python manage.py startapp tareas
-```
-
-
-Para añadir la aplicacion a nuestro proyecto 
-```
-
-python manage.py startapp task
-
-
-```
-
-Para ejecutar modelos de la base de datos 
-
-```
-python manage.py migrate 
-
-
-```
-
-
 
 
 
@@ -58,7 +32,7 @@ python manage.py migrate
 
 ```
 
-### Instalacion modulo django rest framework
+# Instalacion modulo django rest framework
 
 Estando en el entorno virutal 
 
@@ -70,7 +44,7 @@ pip install djangorestframework
 
 ### Instalacion para poder comunicar frontend con backend 
 
-
+Añade headers
 ```
 
 pip install django-cors-headers 
@@ -113,6 +87,106 @@ MIDDLEWARE = [
 ]
 
 ```
+
+configuracion de permiso de conexióm
+Al final del archivo 
+```
+# Cors authorization 
+CORS_ALLOWED_ORIGINS = []
+```
+
+Ejecutar servidor 
+```
+ http://127.0.0.1:8000/  
+```
+
+
+
+
+
+
+
+# Instalar una aplicacion tareas 
+```
+ python manage.py startapp tareas
+```
+
+
+Para añadir la aplicacion a nuestro proyecto 
+```
+
+python manage.py startapp tasks
+
+
+```
+
+Para ejecutar modelos de la base de datos 
+
+```
+python manage.py migrate 
+
+
+```
+
+# Modelo de tareas
+
+``\Merge-colaborador\task\models.py``
+Crear clase de python para crear la tabla task 
+
+
+
+```
+from django.db import models
+
+# Create your models here.
+class Task(models.Model):
+    title = models.CharField(max_length=200)
+    description = models.TextField(blank=True)
+    done = models.BooleanField(default=False)
+
+    def __str__(self):
+        return self.title
+
+```
+
+Crear tabla 
+
+```
+python manage.py makemigrations tasks
+```
+Corre unicamente migraciones de tareas 
+
+``C:\Users\kevin\Desktop\Merge-colaborador\tasks\migrations\0001_initial.py``
+
+
+Para confimar la migracion
+```
+python manage.py migrate tasks      
+```
+
+```
+python manage.py runserver  
+```
+
+# Super usuario 
+```
+python manage.py createsuperuser
+
+```
+
+Completar credenciales ``Guardarla``
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
